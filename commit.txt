@@ -1,7 +1,5 @@
+Name: Botin
+
 Git Commit
 
 A commit saves changes to the local Git repository.
-
-Example:
-git add .
-git commit -m "My first commit"
